@@ -1,5 +1,6 @@
 # Marker based WebAR
-
+# Name : ABHINAV GURU R
+# Register Number : 212225040009
 # AIM:
 
 To create a marker-based WebAR experience using MindAR and Three.js, which detects an image marker and overlays an animated drummer raccoon model that plays background music when the marker is visible.
@@ -28,8 +29,7 @@ Add Audio and Marker Events – Load background audio and play/pause it on marke
 Animate and Render the Scene – Use AnimationMixer to animate the model and render continuously with MindAR.
 
 # PROGRAM:
-NAME:ABHINAV GURU R
-REG NO.:212225040009
+
 
 ## index.html
 ~~~html
